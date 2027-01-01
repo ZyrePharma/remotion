@@ -1,0 +1,22 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "psr-rep",
+  "subject": "a friendly young male pharmaceutical sales representative, full body",
+  "identity": "short ginger-orange spiky hair, soft rosy cheeks, cream short-sleeve polo shirt with white collar, brown trousers, dark grey shoes, flat lineless vector illustration",
+  "pose": null,
+  "recap": "friendly young male pharmaceutical sales representative, full body (short ginger-orange spiky hair, soft rosy cheeks, cream short-sleeve polo shirt with white collar, brown trousers, dark grey shoes, flat lineless vector illustration)",
+  "facing": "right",
+  "facing_parts": null,
+  "view": null,
+  "class": "hero",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": null,
+  "style_ref": null,
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

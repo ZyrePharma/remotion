@@ -1,0 +1,14 @@
+The same friendly young male pharmaceutical sales representative from the FIRST reference image (short ginger-orange spiky hair, soft rosy cheeks, cream short-sleeve polo shirt with white collar, brown trousers, dark grey shoes, flat lineless vector illustration).
+
+Generate a 6-frame walking animation sprite sheet in 2 rows x 3 columns (3:2 aspect ratio), read left to right, top row first, matching the exact character design, proportions, and flat lineless vector style of the FIRST image.
+
+Use the SECOND reference image ONLY as a layout and pose guide. Do not draw any of its grid lines, boxes, grey bands, black ground lines, or stick figures.
+- Keep each pose strictly centered inside its cell with generous empty margin around all sides so no limb touches a cell boundary.
+- The character faces RIGHT in every cell, walking smoothly in a 6-frame loop:
+  0: contact (near leg forward, far leg back)
+  1: down (near leg bent under body, far leg lifted behind)
+  2: passing (near leg pushes off behind, far knee swings forward)
+  3: contact (far leg forward, near leg back)
+  4: down (far leg bent under body, near leg lifted behind)
+  5: passing (far leg pushes off behind, near knee swings forward)
+- Background: solid flat magenta #FF00FF everywhere, with zero shadows, zero text, zero numbers, and zero grid lines.

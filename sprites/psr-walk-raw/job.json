@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 2,
+  "provider": "gemini",
+  "kind": "image",
+  "route": "rest",
+  "apiBase": "https://generativelanguage.googleapis.com/v1beta",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-image:generateContent",
+  "requestedModel": "gemini-3.1-flash-image",
+  "options": {
+    "model": "gemini-3.1-flash-image",
+    "generationConfig": {
+      "responseModalities": [
+        "IMAGE"
+      ],
+      "imageConfig": {
+        "aspectRatio": "3:2",
+        "imageSize": "2K"
+      }
+    }
+  },
+  "promptSha256": "1c4a0e7f5705c6195dc76a1b7ccc7d724441dac468fdf96417f1b9fbdce3d396",
+  "references": [
+    {
+      "path": "C:\\Users\\ZyreIT\\Desktop\\zyrems-video\\sprites\\psr-master\\master.png",
+      "sha256": "7a70b1c6689978f5324331c5feb0db591369a8699166f36f7ec35d72edc9df15",
+      "size": [
+        1024,
+        1024
+      ],
+      "mime": "image/png",
+      "bytes": 90264
+    },
+    {
+      "path": "C:\\Users\\ZyreIT\\Desktop\\zyrems-video\\sprites\\psr-walk-guide\\guide.png",
+      "sha256": "f9fd1c4ce068733a5f74602632164b378de6287ffc3eae5761a5b0107ed62c16",
+      "size": [
+        1536,
+        1024
+      ],
+      "mime": "image/png",
+      "bytes": 15465
+    }
+  ],
+  "lastFrame": null,
+  "keyEnv": "GOOGLE_API_KEY or GEMINI_API_KEY",
+  "paidRequests": 1,
+  "automaticPostRetries": 0,
+  "outDir": "C:\\Users\\ZyreIT\\Desktop\\zyrems-video\\sprites\\psr-walk-raw",
+  "execution": "execute",
+  "capability": {
+    "verifiedAt": "2026-10-06",
+    "docs": [
+      "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image"
+    ],
+    "async": false
+  },
+  "pricing": {
+    "unit": "output_image",
+    "quantity": 1,
+    "qualifiers": {
+      "resolution": "2K"
+    },
+    "inputs": null,
+    "note": "thinking and text tokens are not included; input image tokens are not included"
+  },
+  "fingerprint": "6c893ce9d7c762503ca14045828b623ddb78dc1031c7612b8fe53a7512cff646",
+  "estimate": {
+    "usd": 0.101,
+    "currency": "USD",
+    "basis": "1 output_image x 0.101 = 0.101 USD list price (verified 2026-10-06); excludes tax and rejected attempts; thinking and text tokens are not included; input image tokens are not included",
+    "pricesVersion": "2026-12-27",
+    "items": [
+      {
+        "unit": "output_image",
+        "quantity": 1,
+        "usdEach": 0.101,
+        "usd": 0.101,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing",
+        "verifiedAt": "2026-10-06",
+        "resolution": "2K"
+      }
+    ]
+  },
+  "consent": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-image",
+    "calls": 1,
+    "estimateUsd": 0.101,
+    "apiHost": "generativelanguage.googleapis.com"
+  },
+  "status": "failed",
+  "clientRequestId": "faefd2ba86c747f68a2bd664b5888945",
+  "receipt": {
+    "startedAt": "2026-12-29T18:28:59.407Z",
+    "submittedAt": "2026-12-29T18:28:59.417Z",
+    "completedAt": "2026-12-29T18:28:59.812Z",
+    "wallMs": 406,
+    "providerMs": 390,
+    "attempt": 1,
+    "purpose": "route_media image",
+    "toolVersion": "generate_media/1.1.3",
+    "outcomeCode": "quota"
+  },
+  "ledger": {
+    "projectDir": "C:\\Users\\ZyreIT\\Desktop\\zyrems-video",
+    "reservationId": "11ddaba4634d48a6ae1078f8bc06ecd4",
+    "status": "failed"
+  },
+  "error": {
+    "httpStatus": 429,
+    "code": "429",
+    "type": "RESOURCE_EXHAUSTED",
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: [url] To monitor your current usage, head to: [url] * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3."
+  },
+  "errorType": "MediaError"
+}

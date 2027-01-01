@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+<rect width="1536" height="1024" fill="#ffffff"/>
+<path d="M0,0h512v512h-512z M20,20v472h472v-472z" fill="#c8c8c8" fill-rule="evenodd"/>
+<rect x="76.8" y="76.8" width="358.4" height="358.4" fill="none" stroke="#00aaff" stroke-width="3"/>
+<line x1="76.8" y1="435.2" x2="435.2" y2="435.2" stroke="#000000" stroke-width="2"/>
+<line x1="273.9" y1="423.2" x2="273.9" y2="447.2" stroke="#000000" stroke-width="2"/>
+<polyline points="273.9,296.8 243.6,365.0 193.6,420.5 219.7,420.5" fill="none" stroke="#2050a0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="282.9,199.8 303.5,251.8 348.3,235.6" fill="none" stroke="#2050a0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="273.9,296.8 282.9,181.1" fill="none" stroke="#6e6e6e" stroke-width="22" stroke-linecap="round"/>
+<circle cx="294.1" cy="140.0" r="37.3" fill="none" stroke="#6e6e6e" stroke-width="6"/>
+<polyline points="273.9,296.8 304.3,365.0 329.8,435.2 356.0,435.2" fill="none" stroke="#ff7a00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="282.9,199.8 262.3,251.8 295.8,266.6" fill="none" stroke="#ff7a00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M512,0h512v512h-512z M532,20v472h472v-472z" fill="#c8c8c8" fill-rule="evenodd"/>
+<rect x="588.8" y="76.8" width="358.4" height="358.4" fill="none" stroke="#00aaff" stroke-width="3"/>
+<line x1="588.8" y1="435.2" x2="947.2" y2="435.2" stroke="#000000" stroke-width="2"/>
+<line x1="785.9" y1="423.2" x2="785.9" y2="447.2" stroke="#000000" stroke-width="2"/>
+<polyline points="785.9,287.5 774.7,361.3 705.1,388.5 731.3,388.5" fill="none" stroke="#2050a0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="794.9,190.4 802.5,245.9 846.3,240.5" fill="none" stroke="#2050a0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="785.9,287.5 794.9,171.8" fill="none" stroke="#6e6e6e" stroke-width="22" stroke-linecap="round"/>
+<circle cx="806.1" cy="130.7" r="37.3" fill="none" stroke="#6e6e6e" stroke-width="6"/>
+<polyline points="785.9,287.5 794.6,361.7 781.6,435.2 807.8,435.2" fill="none" stroke="#ff7a00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="794.9,190.4 789.0,246.1 829.3,250.8" fill="none" stroke="#ff7a00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1024,0h512v512h-512z M1044,20v472h472v-472z" fill="#c8c8c8" fill-rule="evenodd"/>
+<rect x="1100.8" y="76.8" width="358.4" height="358.4" fill="none" stroke="#00aaff" stroke-width="3"/>
+<line x1="1100.8" y1="435.2" x2="1459.2" y2="435.2" stroke="#000000" stroke-width="2"/>
+<line x1="1297.9" y1="423.2" x2="1297.9" y2="447.2" stroke="#000000" stroke-width="2"/>
+<polyline points="1297.9,291.5 1325.9,360.8 1298.7,430.3 1324.9,430.3" fill="none" stroke="#2050a0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1306.9,194.5 1287.9,247.2 1322.3,260.9" fill="none" stroke="#2050a0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1297.9,291.5 1306.9,175.8" fill="none" stroke="#6e6e6e" stroke-width="22" stroke-linecap="round"/>
+<circle cx="1318.1" cy="134.7" r="37.3" fill="none" stroke="#6e6e6e" stroke-width="6"/>
+<polyline points="1297.9,291.5 1280.7,364.2 1257.6,435.2 1283.8,435.2" fill="none" stroke="#ff7a00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1306.9,194.5 1318.5,249.2 1362.9,240.5" fill="none" stroke="#ff7a00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0,512h512v512h-512z M20,532v472h472v-472z" fill="#c8c8c8" fill-rule="evenodd"/>
+<rect x="76.8" y="588.8" width="358.4" height="358.4" fill="none" stroke="#00aaff" stroke-width="3"/>
+<line x1="76.8" y1="947.2" x2="435.2" y2="947.2" stroke="#000000" stroke-width="2"/>
+<line x1="273.9" y1="935.2" x2="273.9" y2="959.2" stroke="#000000" stroke-width="2"/>
+<polyline points="273.9,808.8 304.3,877.0 329.8,947.2 356.0,947.2" fill="none" stroke="#2050a0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="282.9,711.8 262.3,763.8 295.8,778.6" fill="none" stroke="#2050a0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="273.9,808.8 282.9,693.1" fill="none" stroke="#6e6e6e" stroke-width="22" stroke-linecap="round"/>
+<circle cx="294.1" cy="652.0" r="37.3" fill="none" stroke="#6e6e6e" stroke-width="6"/>
+<polyline points="273.9,808.8 243.6,877.0 193.6,932.5 219.7,932.5" fill="none" stroke="#ff7a00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="282.9,711.8 303.5,763.8 348.3,747.6" fill="none" stroke="#ff7a00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M512,512h512v512h-512z M532,532v472h472v-472z" fill="#c8c8c8" fill-rule="evenodd"/>
+<rect x="588.8" y="588.8" width="358.4" height="358.4" fill="none" stroke="#00aaff" stroke-width="3"/>
+<line x1="588.8" y1="947.2" x2="947.2" y2="947.2" stroke="#000000" stroke-width="2"/>
+<line x1="785.9" y1="935.2" x2="785.9" y2="959.2" stroke="#000000" stroke-width="2"/>
+<polyline points="785.9,799.5 794.6,873.7 781.6,947.2 807.8,947.2" fill="none" stroke="#2050a0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="794.9,702.4 789.0,758.1 829.3,762.8" fill="none" stroke="#2050a0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="785.9,799.5 794.9,683.8" fill="none" stroke="#6e6e6e" stroke-width="22" stroke-linecap="round"/>
+<circle cx="806.1" cy="642.7" r="37.3" fill="none" stroke="#6e6e6e" stroke-width="6"/>
+<polyline points="785.9,799.5 774.7,873.3 705.1,900.5 731.3,900.5" fill="none" stroke="#ff7a00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="794.9,702.4 802.5,757.9 846.3,752.5" fill="none" stroke="#ff7a00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1024,512h512v512h-512z M1044,532v472h472v-472z" fill="#c8c8c8" fill-rule="evenodd"/>
+<rect x="1100.8" y="588.8" width="358.4" height="358.4" fill="none" stroke="#00aaff" stroke-width="3"/>
+<line x1="1100.8" y1="947.2" x2="1459.2" y2="947.2" stroke="#000000" stroke-width="2"/>
+<line x1="1297.9" y1="935.2" x2="1297.9" y2="959.2" stroke="#000000" stroke-width="2"/>
+<polyline points="1297.9,803.5 1280.7,876.2 1257.6,947.2 1283.8,947.2" fill="none" stroke="#2050a0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1306.9,706.5 1318.5,761.2 1362.9,752.5" fill="none" stroke="#2050a0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1297.9,803.5 1306.9,687.8" fill="none" stroke="#6e6e6e" stroke-width="22" stroke-linecap="round"/>
+<circle cx="1318.1" cy="646.7" r="37.3" fill="none" stroke="#6e6e6e" stroke-width="6"/>
+<polyline points="1297.9,803.5 1325.9,872.8 1298.7,942.3 1324.9,942.3" fill="none" stroke="#ff7a00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1306.9,706.5 1287.9,759.2 1322.3,772.9" fill="none" stroke="#ff7a00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
